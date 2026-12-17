@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6efe0">
+  <meta name="description" content="Una biblioteca personale, una pagina alla volta.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self'; connect-src 'self'; style-src 'self'; font-src 'self' blob: data:; img-src 'self' blob: data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Just One Page · Quaderno</title>
+  <link rel="icon" href="./icon.svg">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./quaderno.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <header id="masthead">
+    <div class="eyebrow">Il tuo ritmo di lettura</div>
+    <div class="mastline"><h1>Just One Page</h1><button id="options" class="plain" aria-label="Impostazioni">⚙</button></div>
+  </header>
+  <main>
+    <section id="home">
+      <div id="hero"></div>
+      <section class="today">
+        <h2>Oggi</h2><p id="today-count">0 pagine PDF · 0 sezioni EPUB</p>
+      </section>
+    </section>
+    <section id="library">
+      <div class="section-head">
+        <h2>Libreria</h2>
+        <button id="import" class="plain">↓ Importa</button>
+        <input id="files" type="file" accept=".epub,.pdf,application/epub+zip,application/pdf" multiple hidden>
+      </div>
+      <p id="status" role="status"></p>
+      <div id="books" class="books"></div>
+    </section>
+    <section id="reader" hidden>
+      <div class="reader-head">
+        <button id="close" class="plain" aria-label="Torna alla libreria">‹ Libreria</button>
+        <button id="appearance" class="plain" aria-label="Aspetto">Aa</button>
+      </div>
+      <h2 id="reader-title"></h2>
+      <div id="paper" tabindex="0" aria-label="Contenuto di lettura"></div>
+      <div class="reader-controls">
+        <button id="prev" aria-label="Precedente">‹</button>
+        <button id="mark">Segna come letto</button>
+        <button id="next" aria-label="Successivo">›</button>
+      </div>
+      <label id="location" for="jump">Vai a una posizione</label>
+      <select id="jump"></select>
+      <p id="reader-status" role="status"></p>
+    </section>
+  </main>
+  <nav id="nav" aria-label="Navigazione">
+    <button id="nav-home" aria-current="true"><span aria-hidden="true">⌂</span>Home</button>
+    <button id="nav-library"><span aria-hidden="true">▤</span>Libreria</button>
+    <button id="nav-settings"><span aria-hidden="true">⚙</span>Profilo</button>
+  </nav>
+  <dialog id="settings">
+    <h2>Aspetto</h2>
+    <label for="theme">Tema</label><select id="theme"><option value="paper">Carta</option><option value="night">Notte</option><option value="sepia">Seppia</option></select>
+    <label for="size">Testo EPUB</label><select id="size"><option value="small">Piccolo</option><option value="medium">Medio</option><option value="large">Grande</option></select>
+    <p>Libri e progressi sono conservati su questo browser. Non sono sincronizzati con Android.</p>
+    <p id="install-info">Per installarla, usa «Installa app» nel menu del browser o «Aggiungi alla schermata Home» su iOS.</p>
+    <button id="install" hidden>Installa</button>
+    <button id="settings-close">Chiudi</button>
+  </dialog>
+  <noscript>Per consultare la libreria abilita JavaScript nel browser.</noscript>
+</body>
+</html>

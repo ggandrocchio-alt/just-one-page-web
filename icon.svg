@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" aria-label="Just One Page · Ex libris">
+  <rect width="512" height="512" fill="#efe2c7"/>
+  <rect x="83" y="77" width="346" height="358" fill="none" stroke="#26231d" stroke-width="8"/>
+  <rect x="99" y="93" width="314" height="326" fill="none" stroke="#26231d" stroke-width="3"/>
+  <path fill="#26231d" d="M124 165h92v12h-23v112c0 26-21 45-52 45h-18v-14h14c16 0 26-12 26-30V177h-39zM224 197l37-32h18v151h21v13h-72v-13h23V194l-27 13zM308 165h47c34 0 54 15 54 43 0 29-20 46-54 46h-12v62h26v13h-61v-13h7V177h-7zm35 13v63h9c20 0 28-13 28-32s-8-31-28-31z"/>
+  <path d="M166 369h180" fill="none" stroke="#26231d" stroke-width="3"/>
+  <path d="M245 369l11-8 11 8-11 8z" fill="#26231d"/>
+</svg>
